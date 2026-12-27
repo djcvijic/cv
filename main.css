@@ -34,7 +34,20 @@ a:active {
     color: #CD2553;
 }
 
-h1 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    font-size: inherit;
+    font-weight: inherit;
+    font-style: normal;
+    color: inherit;
+}
+
+.heading-section {
     margin: 0 0 16px 0;
     font-size: 28px;
     font-weight: normal;
@@ -42,20 +55,20 @@ h1 {
     color: #0099ff;
 }
 
-h2 {
+.heading-item {
     margin: 0 0 8px 0;
     font-size: 20px;
     font-weight: normal;
 }
 
-h3 {
+.heading-meta {
     margin: 0 0 8px 0;
     font-size: 16px;
     font-weight: normal;
     font-style: italic;
 }
 
-h4 {
+.heading-group {
     margin: 16px 0 8px 0;
     font-size: 16px;
     font-weight: normal;
@@ -239,7 +252,7 @@ ul ::marker {
 .skills-grid {
     display: grid;
     gap: 32px;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
 }
 
 .skill-subsection>ul {
@@ -337,6 +350,24 @@ ul ::marker {
 
     .info-long {
         display: none;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-subsection>ul {
+        display: inline;
+        list-style: none;
+    }
+
+    .skill-subsection>ul>li {
+        display: inline;
+        margin: 0;
+    }
+
+    .skill-subsection>ul>li:not(:last-child)::after {
+        content: " · ";
     }
 
     #contact-info {
